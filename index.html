@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almira Aina - CV</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --sage: #C2DC80;
+    --petal: #EA9CAF;
+    --orchid: #D56989;
+    --lilac: #F3EEF1;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: var(--lilac);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:950px;
+    background:white;
+    border-radius:35px;
+    padding:60px;
+    box-shadow:0 20px 50px rgba(213,105,137,0.2);
+    position:relative;
+}
+
+/* soft decorative circles */
+.card::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    background:var(--petal);
+    border-radius:50%;
+    top:-120px;
+    right:-100px;
+    opacity:0.25;
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+    width:220px;
+    height:220px;
+    background:var(--sage);
+    border-radius:50%;
+    bottom:-100px;
+    left:-80px;
+    opacity:0.3;
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    margin-bottom:50px;
+}
+
+.profile-img{
+    width:200px;
+    height:200px;
+    border-radius:30px;
+    object-fit:cover;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.name h1{
+    font-size:46px;
+    font-weight:800;
+    color:var(--orchid);
+}
+
+.name p{
+    font-size:18px;
+    color:#555;
+    margin-top:10px;
+}
+
+.section{
+    margin-bottom:35px;
+}
+
+.section h2{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:15px;
+    color:var(--orchid);
+    letter-spacing:2px;
+}
+
+.section p, .section li{
+    font-size:15px;
+    line-height:1.8;
+    color:#444;
+}
+
+.timeline p{
+    margin-bottom:8px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skill{
+    padding:10px 18px;
+    border-radius:25px;
+    background:var(--petal);
+    color:white;
+    font-size:13px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:var(--orchid);
+    transform:translateY(-3px);
+}
+
+.footer{
+    margin-top:30px;
+    font-size:14px;
+    color:#777;
+    border-top:2px solid var(--lilac);
+    padding-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="header">
+        <img src="/IMG_2461.jpeg" 
+        alt="Profile Photo" class="profile-img">
+
+        <div class="name">
+            <h1>ALMIRA AINA</h1>
+            <p>Diplomat • International Relations Graduate • Global Communicator</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>PROFILE</h2>
+        <p>
+            International Relations graduate with a strong passion for diplomacy,
+            global affairs, and international cooperation. Currently serving as a diplomat,
+            representing national interests through strategic negotiation and impactful
+            cross-cultural communication.
+        </p>
+    </div>
+
+    <div class="section timeline">
+        <h2>EDUCATION</h2>
+        <p><strong>Universitas Indonesia</strong> – International Relations (2023 – 2026)</p>
+        <p>Jagat Arsy World Civilization Boarding School (2023 – 2026)</p>
+        <p>Bintang Pelajar Islamic Boarding School (2020 – 2023)</p>
+    </div>
+
+    <div class="section">
+        <h2>CORE SKILLS</h2>
+        <div class="skills">
+            <div class="skill">Good Communication</div>
+            <div class="skill">Public Speaking</div>
+            <div class="skill">Negotiation</div>
+            <div class="skill">Diplomacy</div>
+            <div class="skill">Leadership</div>
+            <div class="skill">Strategic Thinking</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>PROFESSIONAL EXPERIENCE</h2>
+        <ul>
+            <li>Diplomat – Ministry of Foreign Affairs</li>
+            <li>International Conference Representative</li>
+            <li>Global Policy Research Contributor</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        Email: almiiraaina@gmail.com • Instagram: @almirain
+    </div>
+
+</div>
+
+</body>
+</html>
